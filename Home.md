@@ -1,7 +1,8 @@
 # Entity Framework Designer
-Entity Framework visual design surface and code-first code generation for EF6, Core and beyond.
+<h2>Entity Framework visual design surface and code-first code generation<br/>
+for EF6, EFCore and beyond.</h2>
 
-This Visual Studio 2017 extension adds a new file type (.efmodel) that allows for visual design of persistent classes. Inheritance, unidirectional and bidirectional associations are all supported. Enumerations are also included in the visual model, as is the ability to add text blocks to explain potentially arcane parts of your design. T4 files are used to generate code-first DBContext and POCO class files for both EF6 and EFCore, and these can be modified to generate your own particular style.
+This Visual Studio 2017 IDE extension adds a new file type (.efmodel) that allows for visual design of persistent classes. Inheritance, unidirectional and bidirectional associations are all supported. Enumerations are also included in the visual model, as is the ability to add text blocks to explain potentially arcane parts of your design. T4 files are used to generate code-first DBContext and POCO class files for both EF6 and EFCore, and these can be modified to generate your own particular style.
 
 If you are used to the Entity Framework visual modeling that came with prior versions of Visual Studio, you'll be pretty much at home. The goal was to duplicate at least those features and, in addition, all the things that annoyed me for their not being there. Things like
 - the ability to show and hide parts of the model
@@ -12,9 +13,9 @@ If you are used to the Entity Framework visual modeling that came with prior ver
 - string length, index flags, required attributes and other properties being available in the designer
 - plus many other tiny bits that kept getting under my skin.
 
-One of my biggest annoyances with EF has been the completely disparate approaches in code-first, model-first and database-first. There is no logical reason why these approaches couldn't center around a common, easily used core. [Simon Hughes](#https://github.com/sjh37) has been doing a great job with his [EntityFramework-Reverse-POCO-Code-First-Generator](#https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator) project, and this extension aims to continue that momentum with visual modeling, centering everything on what's been commonly called "code-first" EF. Because, frankly, the CSDL, SSDL and MSL are implementation details that a good tool should abstract away.
+One of my biggest annoyances with EF has been the completely disparate approaches in code-first, model-first and database-first. There is no logical reason why these approaches couldn't center around a common, easily used core. [Simon Hughes](https://github.com/sjh37) has been doing a great job with his [EntityFramework-Reverse-POCO-Code-First-Generator](https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator) project, and this extension aims to continue that momentum with visual modeling, centering everything on what's been commonly called "code-first" EF. Because, frankly, the CSDL, SSDL and MSL are implementation details that a good tool should abstract away.
 
-This README is going to take a while to finish, but I wanted to get the project out so folks could kick the tires and let me know what needs fixing. It's been used in production (i.e., generating code for real projects) for quite a while, but more eyes and different approaches are always good.
+This documentation is a work-in-progress, but I wanted to get the project out so folks could kick the tires and let me know what needs fixing. The tool has been used in production (i.e., generating code for real projects) for quite a while, but more eyes and different approaches are always good.
 
 ## Quick Start
 
