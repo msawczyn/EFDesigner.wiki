@@ -14,7 +14,6 @@ If you are used to the Entity Framework visual modeling that came with prior ver
 
 ## Contents
 
-- [About](#about)
 - [Installation](#installation)
 - [Using the designer](#documentation)
   - [T4 Templates](#templates)
