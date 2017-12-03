@@ -24,6 +24,6 @@ This README is going to take a while to finish, but I wanted to get the project 
 - With _Visual C# Items_ selected in the tree to the left, find _EFDesigner_ in the list on the right and select it.
 - Rename the file to your liking. The name of the file will become the default name of the generated DbContext, though you can change that later.
 - Click Add.
-- Opening the _<your file name>.efmodel_ file will present you with a blank design surface, and your toolbox will display the items you can add to your model.
+- Opening the _[your file name].efmodel_ file will present you with a blank design surface, and your toolbox will display the items you can add to your model.
 - Read the rest of this Wiki to get details on things you don't find obvious :-).
 
