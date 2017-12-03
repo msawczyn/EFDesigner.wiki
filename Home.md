@@ -12,16 +12,20 @@ If you are used to the Entity Framework visual modeling that came with prior ver
 - string length, index flags, required attributes and other properties being available in the designer
 - plus many other tiny bits that kept getting under my skin.
 
+One of my biggest annoyances with EF has been the completely disparate approaches in code-first, model-first and database-first. There is no logical reason why these approaches couldn't center around a common, easily used core. [Simon Hughes](#https://github.com/sjh37) has been doing a great job with his [EntityFramework-Reverse-POCO-Code-First-Generator](#https://github.com/sjh37/EntityFramework-Reverse-POCO-Code-First-Generator) project, and this extension aims to continue that momentum with visual modeling, centering everything on what's been commonly called "code-first" EF. Because, frankly, the CSDL, SSDL and MSL are implementation details that a good tool should abstract away.
+
+This README is going to take a while to finish, but I wanted to get the project out so folks could kick the tires and let me know what needs fixing. It's been used in production (i.e., generating code for real projects) for quite a while, but more eyes and different approaches are always good.
+
 ## Contents
 
 - [Installation](https://github.com/msawczyn/EFDesigner/wiki/Installation)
-- [Using the designer](#documentation)
-  - [T4 Templates](#templates)
-  - [Design Surface](#designer)
-    - [Entities](#entity)
-    - [Associations](#associations)
-    - [Inheritance](#inheritance)
-    - [Comments](#comments)
-    - [Enums](#enums)
-- [Development](#development)
-- [License](#license)
+- [Using the designer](https://github.com/msawczyn/EFDesigner/wiki/Using-the-designer)
+  - [T4 Templates](https://github.com/msawczyn/EFDesigner/wiki/Templates)
+  - [Design Surface](https://github.com/msawczyn/EFDesigner/wiki/Designer)
+    - [Entities](https://github.com/msawczyn/EFDesigner/wiki/Entities)
+    - [Associations](https://github.com/msawczyn/EFDesigner/wiki/Associations)
+    - [Inheritance](https://github.com/msawczyn/EFDesigner/wiki/Inheritance)
+    - [Enums](https://github.com/msawczyn/EFDesigner/wiki/Enumerations)
+    - [Comments](https://github.com/msawczyn/EFDesigner/wiki/Comments)
+- [Development](https://github.com/msawczyn/EFDesigner/wiki/Development)
+- [License](https://github.com/msawczyn/EFDesigner/wiki/License)
