@@ -1,3 +1,5 @@
+[Home](https://github.com/msawczyn/EFDesigner/wiki)
+
 [Installation](https://github.com/msawczyn/EFDesigner/wiki/Installation)
 
 [Using the designer](https://github.com/msawczyn/EFDesigner/wiki/Using-the-designer)
