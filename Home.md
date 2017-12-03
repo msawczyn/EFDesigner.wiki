@@ -14,7 +14,7 @@ If you are used to the Entity Framework visual modeling that came with prior ver
 
 ## Contents
 
-- [Installation](#installation)
+- [Installation](https://github.com/msawczyn/EFDesigner/wiki/Installation)
 - [Using the designer](#documentation)
   - [T4 Templates](#templates)
   - [Design Surface](#designer)
