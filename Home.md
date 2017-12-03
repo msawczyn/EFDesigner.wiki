@@ -16,16 +16,14 @@ One of my biggest annoyances with EF has been the completely disparate approache
 
 This README is going to take a while to finish, but I wanted to get the project out so folks could kick the tires and let me know what needs fixing. It's been used in production (i.e., generating code for real projects) for quite a while, but more eyes and different approaches are always good.
 
-## Contents
+## Quick Start
 
-- [Installation](https://github.com/msawczyn/EFDesigner/wiki/Installation)
-- [Using the designer](https://github.com/msawczyn/EFDesigner/wiki/Using-the-designer)
-  - [T4 Templates](https://github.com/msawczyn/EFDesigner/wiki/Templates)
-  - [Design Surface](https://github.com/msawczyn/EFDesigner/wiki/Designer)
-    - [Entities](https://github.com/msawczyn/EFDesigner/wiki/Entities)
-    - [Associations](https://github.com/msawczyn/EFDesigner/wiki/Associations)
-    - [Inheritance](https://github.com/msawczyn/EFDesigner/wiki/Inheritance)
-    - [Enums](https://github.com/msawczyn/EFDesigner/wiki/Enumerations)
-    - [Comments](https://github.com/msawczyn/EFDesigner/wiki/Comments)
-- [Development](https://github.com/msawczyn/EFDesigner/wiki/Development)
-- [License](https://github.com/msawczyn/EFDesigner/wiki/License)
+- Install the plugin by either downloading the VSIX file in the /dist directory or, better, using NuGet to pull it from the Visual Studio Marketplace. The NuGet approach will help you keep it up to date when enhancements and bug fixes are made.
+- Create a project in Visual Studio -- the kind of project doesn't matter. If you haven't already done so, use NuGet to add Entity Framework or Entity Framework Core to the project (since it doesn't make much sense to create EF code without using EF, right?).
+- Right-click the project root and select _Add/New Item..._ from the dropdown menu.
+- With _Visual C# Items_ selected in the tree to the left, find _EFDesigner_ in the list on the right and select it.
+- Rename the file to your liking. The name of the file will become the default name of the generated DbContext, though you can change that later.
+- Click Add.
+- Opening the _<your file name>.efmodel_ file will present you with a blank design surface, and your toolbox will display the items you can add to your model.
+- Read the rest of this Wiki to get details on things you don't find obvious :-).
+
