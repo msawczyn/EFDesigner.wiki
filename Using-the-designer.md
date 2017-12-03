@@ -2,8 +2,6 @@ You should think of this extension as two parts: one is the modeling surface and
 
   - [Templates](#templates)
   - [Designer](#designer)
-    - [Entities](#entity)
-    - [Associations](#associations)
-    - [Inheritance](#inheritance)
-    - [Comments](#comments)
-    - [Enums](#enums)
+    - [T4 Templates](https://github.com/msawczyn/EFDesigner/wiki/Templates)
+    - [Design Surface](https://github.com/msawczyn/EFDesigner/wiki/Designer)
+    - [Entities](https://github.com/msawczyn/EFDesigner/wiki/Entities)
