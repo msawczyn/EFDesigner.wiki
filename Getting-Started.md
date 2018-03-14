@@ -38,12 +38,10 @@ This gives you separation for your DbContext class (and its satellites), your pe
 
 Three files will be added to your project: [name].efmodel, [name].efmodel.diagram and [name].tt
 
-
 **It's important that these file names stay in sync** should you decide to rename them. In fact, if you do rename them, you'll need to make a manual edit to the .tt to let it know the name of the .efmodel file, since it needs to find that when you want to generate code. That's in line 17 of the .tt file, but we'll talk more about that later.
 
-When the designer is open and selected, the Visual Studio Toolbox will display various items that can be added to the designer.
-
-![toolbox](https://raw.githubusercontent.com/msawczyn/EFDesigner/master/docs/Toolbox.jpg)
+<img align="right" src="https://raw.githubusercontent.com/msawczyn/EFDesigner/master/docs/Toolbox.jpg">
+Open the .efmodel file and -- voila! -- you're presented with a blank screen. No worries -- there is where you'll model your classes. In your toolbox, you'll see various items that can be added to model.
 
 | Tool                       | Description                                          |
 | :------------------------- | :--------------------------------------------------- |
