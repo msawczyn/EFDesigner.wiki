@@ -3,7 +3,7 @@
 
 This Visual Studio 2017 IDE extension adds a new file type (.efmodel) that allows for visual design of persistent classes. Inheritance, unidirectional and bidirectional associations are all supported. Enumerations are also included in the visual model, as is the ability to add text blocks to explain potentially arcane parts of your design. T4 files are used to generate code-first DBContext and POCO class files for both EF6 and EFCore, and these can be modified to generate your own particular style.
 
-If you are used to the Entity Framework visual modeling that came with prior versions of Visual Studio, you'll be pretty much at home. The goal was to duplicate at least those features and, in addition, all the things that annoyed me for their not being there. Things like
+If you are used to the Entity Framework visual modeling that came with prior versions of Visual Studio, you'll be pretty much at home. The goal was to duplicate at least those features and, in addition, all the things that should have been there. Things like
 - the ability to show and hide parts of the model
 - easy customization of generated output
 - class nodes that can be colored to visually group the model
