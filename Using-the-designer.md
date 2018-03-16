@@ -66,6 +66,8 @@ A peek at the Property page when you have the design surface selected (the backg
 <tr><td>Transform On Save</td><td><i>Boolean</i>. If true, will run Visual Studio's Transform All Templates command when the model is saved</td></tr>
 <tr><td>Warn On Missing Documentation</td><td><i>Boolean</i>. If true, will generate warnings when summary documentation is missing for classes, properties and association ends.</td></tr>
 </table>
-[More to come]
+
+### Next Step ###
+[Adding persistent entities](Entities)
 
 
