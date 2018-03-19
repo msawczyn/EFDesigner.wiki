@@ -17,7 +17,10 @@ More than one design surface can be added to your project, just as more than one
 ## Create your project
 
 <img align="right" src="images/Solution.jpg">
-Create a solution and a project. Project type doesn't matter, but best practices are to create a class library project to hold your entities so that the entities can be shared across multiple host programs (web app, console app, etc.). Go ahead and delete the Class1.cs file that's automatically added.
+
+Create a solution and a project. **Please note** that, as of this writing, ASP.NET Core and WebSite projects don't allow project items of type "Data" to be added via "Add New Item", so you won't be able to add an .efmodel file to those project types. 
+
+Best practices are to create a class library project to hold your entities so that the entities can be shared across multiple host programs (web app, console app, etc.). Go ahead and delete the Class1.cs file that's automatically added.
 
 Note that the T4 templates included in the installation only generate *C#* code, although any language _could_ be generated. We welcome any submissions of T4 templates for other languages.
 
