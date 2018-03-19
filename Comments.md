@@ -6,3 +6,6 @@
 
 [Coming soon]
 
+### Next Step 
+[Generating Code](Templates)
+

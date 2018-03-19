@@ -10,3 +10,5 @@ With the designer open, find the Entity tool in your toolbox. Click and hold dow
 
 You should see a new class appear on the design surface:
 
+### Next Step 
+[Associations](Associations)

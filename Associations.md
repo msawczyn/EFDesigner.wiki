@@ -10,3 +10,5 @@
 
 [Coming soon]
 
+### Next Step 
+[Inheritance](Inheritance)
